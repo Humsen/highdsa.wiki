@@ -1,3 +1,7 @@
+### 完善URL为：`http://ip:端口/项目名称/rest_url?param1=value1&param2=value2?...`
+### 项目名称：highdsa-restful-app
+### rest_url为以下接口文档中的URL
+
 ## 1. 测试是否登录
 
 * 接口功能：测试是否登录

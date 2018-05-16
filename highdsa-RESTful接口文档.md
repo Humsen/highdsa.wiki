@@ -236,3 +236,30 @@
 
 ------------
 
+## 9. 找回密码
+
+* 接口功能：校验验证码，重置密码
+* HTTP方法：`POST`
+* 请求URL：`/app/v1/password`
+* 请求参数：
+
+ |  参数名称 | 参数类型  | 默认值  | 说明  |
+ | ------------ | ------------ | ------------ | ------------ |
+ |  phone_number| String  |  - |  手机号 |
+ |  captcha| String  |  - |  验证码 |
+ |  new_password| String  |  - |  新密码 |
+
+* 返回结果示例
+```
+{
+    "success": true,
+    "message": "修改密码成功"
+}
+```
+* 说明
+```
+成功success为true,message为相应信息
+失败success为false,message为相应信息
+```
+
+------------

@@ -197,8 +197,8 @@
 * 返回结果示例
 ```
 {
-    "success": true,
-    "message": "验证码发送成功"
+    "success": false,
+    "message": "806457"
 }
 ```
 * 说明

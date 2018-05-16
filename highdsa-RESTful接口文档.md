@@ -203,8 +203,8 @@
 ```
 * 说明
 ```
-成功success为true,message为相应信息
-失败success为false,message为相应信息
+成功success为true,message为验证码
+失败success为false,message为相验证码
 ```
 
 ------------
@@ -239,7 +239,7 @@
 ## 9. 找回密码
 
 * 接口功能：校验验证码，重置密码
-* HTTP方法：`POST`
+* HTTP方法：`PUT`
 * 请求URL：`/app/v1/password`
 * 请求参数：
 

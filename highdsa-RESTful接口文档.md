@@ -279,7 +279,18 @@
 ```
 {
     "success": true,
-    "message": "修改密码成功"
+    "message": {
+        "userId": 1000,
+        "userNickName": "天哥",
+        "userRegisterTime": 1523605040885,
+        "userHeadUrl": "https://image.husen.com/sys/v1/user/1000",
+        "userSex": true,
+        "userAddress": null,
+        "userAge": null,
+        "userBirthday": "19950810",
+        "userDesc": "客户1000",
+        "userLastLoginTime": 1523605040885
+    }
 }
 ```
 * 说明
@@ -299,13 +310,24 @@
 
  |  参数名称 | 参数类型  | 默认值  | 说明  |
  | ------------ | ------------ | ------------ | ------------ |
- |  username| String  |  - |  手机号 |
+ |  username| String  |  - |  用户名 |
 
 * 返回结果示例
 ```
 {
     "success": true,
-    "message": "修改密码成功"
+    "message": {
+        "userId": 1000,
+        "userNickName": "天哥",
+        "userRegisterTime": 1523605040885,
+        "userHeadUrl": "https://image.husen.com/sys/v1/user/1000",
+        "userSex": true,
+        "userAddress": null,
+        "userAge": null,
+        "userBirthday": "19950810",
+        "userDesc": "客户1000",
+        "userLastLoginTime": 1523605040885
+    }
 }
 ```
 * 说明
